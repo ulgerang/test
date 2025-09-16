@@ -7,6 +7,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
     {
         gameObject.SetActive(true);
         transform.position = Vector3.one;
+        
     }
 
     // Update is called once per frame
